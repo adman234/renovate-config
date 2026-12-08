@@ -8,6 +8,8 @@
   ],
   "schedule": ["before 6am on monday"],
   "prConcurrentLimit": 5,
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboard": { "osvVulnerabilitySummary": "unresolved" },
   "packageRules": [
     {
       "description": "GitHub Actions: one grouped PR, merged automatically once checks pass",
