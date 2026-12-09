@@ -6,7 +6,10 @@
     ":dependencyDashboard",
     "customManagers:dockerfileVersions"
   ],
-  "schedule": ["before 6am on monday"],
+  "timezone": "America/Chicago",
+  "schedule": ["on monday"],
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboard": { "osvVulnerabilitySummary": "unresolved" },
   "prConcurrentLimit": 5,
   "packageRules": [
     {

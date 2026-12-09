@@ -18,7 +18,7 @@ Shared [Renovate](https://docs.renovatebot.com/) settings for my repos, so the r
 
 ## What the defaults do
 
-- Runs Monday mornings, at most 5 open PRs per repo.
+- Runs any time on Monday (US Central time), at most 5 open PRs per repo. Security fixes from GitHub alerts and the OSV database are proposed right away.
 - Each repo gets a **Dependency Dashboard** issue listing every pending update.
 - GitHub Actions updates come as one grouped PR and merge automatically.
 - torch / torchvision / torchaudio / CUDA images are grouped and never auto-merged.
