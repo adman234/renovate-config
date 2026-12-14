@@ -26,7 +26,7 @@
     },
     {
       "description": "Android build tools break builds often; always review by hand",
-      "matchPackageNames": ["com.android.tools.build:gradle", "/^org\\.jetbrains\\.kotlin/", "com.google.devtools.ksp"],
+      "matchPackageNames": ["com.android.tools.build:gradle", "/^com\\.android\\.(application|library|test|dynamic-feature)(:|$)/", "/^org\\.jetbrains\\.kotlin/", "com.google.devtools.ksp"],
       "groupName": "Android build tools",
       "automerge": false
     },
