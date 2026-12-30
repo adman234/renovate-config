@@ -23,6 +23,7 @@ Shared [Renovate](https://docs.renovatebot.com/) settings for my repos, so the r
 - GitHub Actions updates come as one grouped PR and merge automatically.
 - torch / torchvision / torchaudio / CUDA images are grouped and never auto-merged.
 - Android Gradle Plugin, Kotlin and KSP are grouped and never auto-merged.
+- Once a week, one PR updates the indirect packages in lock files (npm, uv, Bundler). It never merges itself.
 - Major updates wait until you tick them on the Dependency Dashboard.
 
 ## Tracking versions inside Dockerfiles
